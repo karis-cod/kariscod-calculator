@@ -1,0 +1,50 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.container{
+  width: 300px;
+  height: 420px;
+  margin: 50px auto;
+  background: black;
+  padding: 0px 5px;
+  border-radius: 8px;
+}
+form{
+  margin: 10px;
+}
+#inp{
+  position: relative;
+  left:-15px;
+  border: none;
+  background: rgb(31, 30, 30);
+  color: white;
+  font-size: 30px;
+  width: 300px;
+  height: 75px;
+  border-radius: 8px 8px 0px 0px;
+}
+.con{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 4px;
+}
+.calcnum, .calcnumo{
+  width: 60px;
+  height: 60px;
+  background: rgb(68, 66, 66);
+  color: white;
+  font-size: 20px;
+  border: none;
+  border-radius: 50%;
+}
+.calcnumo{
+  background: rgb(255, 136, 0);
+}
+.calcnumo:active{
+  background: rgb(255, 115, 0) ;
+}
+.calcnum:active{
+  background: rgb(31, 30, 30);
+}
